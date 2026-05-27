@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="暗区突围 - 粉丝留言板，分享你的想法与建议。">
+  <title>粉丝留言 | 暗区突围</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- ==================== 导航栏 ==================== -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="./index.html" class="logo">
+        <div class="logo-icon">A</div>
+        <span class="logo-text">暗区<span>突围</span></span>
+      </a>
+
+      <nav class="nav">
+        <a href="./index.html">首页</a>
+        <a href="./ljgd.html">了解更多</a>
+        <a href="./jctj.html">精彩推荐</a>
+        <div class="nav-item-dropdown">
+          <a href="javascript:void(0)">在线视频</a>
+          <div class="dropdown-menu">
+            <a href="./zxsp/zxsp1.html">推荐视频 ①</a>
+            <a href="./zxsp/zxsp2.html">推荐视频 ②</a>
+          </div>
+        </div>
+        <a href="./gwly.html" class="active">粉丝留言</a>
+      </nav>
+
+      <button class="menu-toggle" aria-label="菜单">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== Banner ==================== -->
+  <section class="page-banner">
+    <img src="./images/b0fcaa845473a6a89462204ba493628.jpg" alt="粉丝留言">
+    <div class="banner-content">
+      <h1>粉丝 <span class="highlight">留言</span></h1>
+      <p>你的每一句话，都是我们前进的动力</p>
+    </div>
+  </section>
+
+  <!-- ==================== 留言表单 ==================== -->
+  <section class="guestbook-section">
+    <div class="container">
+      <div class="guestbook-layout">
+        <div class="guestbook-info reveal">
+          <h2>留下你的想法</h2>
+          <p>
+            无论是游戏建议、活动反馈，还是想对暗区突围说的话，都可以在这里告诉我们。每一位先锋的声音都至关重要。
+          </p>
+          <br>
+          <p>
+            我们会认真阅读每一条留言，并努力让暗区变得更好。感谢你的支持！
+          </p>
+          <br>
+          <p style="color: var(--color-text-muted); font-size: 0.9rem;">
+            📮 留言将发送至我们的官方邮箱
+          </p>
+        </div>
+
+        <form class="guestbook-form reveal reveal-delay-1" action="mailto:874824173@qq.com" method="post" enctype="text/plain">
+          <div class="form-group">
+            <label for="comment">留言内容 <span class="required">*</span></label>
+            <textarea id="comment" name="comment" class="form-textarea" placeholder="请简述您的建议和看法……" required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="name">昵称 <span class="required">*</span></label>
+            <input id="name" type="text" name="name" class="form-input" placeholder="请输入您的昵称" required>
+          </div>
+
+          <div class="form-group">
+            <label for="tel">联系方式</label>
+            <input id="tel" type="tel" name="tel" class="form-input" placeholder="手机号 / 邮箱（用于反馈回复）">
+          </div>
+
+          <button type="submit" class="form-submit">发送留言 →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 页脚 ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 暗区突围 · 粉丝应援站 &nbsp;|&nbsp; 学分欢迎光临 ~</p>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
